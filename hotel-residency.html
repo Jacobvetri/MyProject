@@ -1,0 +1,941 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Grand Azure Residency — Luxury 5-star hotel with premium rooms, fine dining, spa, and world-class amenities. Book your stay today.">
+  <title>Ayman Residency | Luxury Hotel & Suites</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="hotel-style.css">
+</head>
+<body>
+
+  <!-- Preloader -->
+  <div class="preloader" id="preloader">
+    <div class="preloader-logo">Ayman Residency</div>
+    <div class="preloader-bar"><span></span></div>
+  </div>
+
+  <!-- Top Bar -->
+  <div class="top-bar">
+    <div class="container">
+      <div class="top-bar-info">
+        <span><i class="fas fa-map-marker-alt"></i> Kilanakkarai, Tiruvannamalai , Tamilnadu</span>
+        <span><i class="fas fa-phone"></i><a href="tel:+91 9514810530">(+91) 9514810530</a>
+        <span><i class="fas fa-envelope"></i><a href="https://mail.google.com/mail/u/2/#inbox?compose=new">aymanresidency21@gmail.com</a></span>
+      </div>
+      <div class="top-bar-social">
+        <a href="https://www.facebook.com/" aria-label="Facebook" style="color: blue;font-size: x-large;font-weight: 200;"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://www.instagram.com/" aria-label="Instagram" style="color: rgb(251, 8, 130);font-size: x-large;font-weight: 200;"><i class="fab fa-instagram"></i></a>
+        <a href="https://studio.youtube.com/channel/UCEp7JyclU9eryp9SgDvug2A" aria-label="YouTube" style="color: #FF0000; font-size: x-large;font-weight: 200;" ><i class="fab fa-youtube"></i></a>
+          <a href="http:/wa.me/919514810530" aria-label="Whatsapp" style="color:rgb(8, 205, 8); font-size: x-large;font-weight: 200;"><i class="fab fa-whatsapp"></i></a>
+        <a href="#" aria-label="TripAdvisor"><i class="fab fa-tripadvisor"></i></a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="container">
+      <a href="#" class="logo-link">
+        <div>
+        <span class="logo">
+            <img src="E:/Ayman/logo.png" alt="Logo" width="50px" height="200px">
+        </span>
+        <span class="brand-name">Ayman Residency</span>
+    </div>
+      </a>
+
+      <div class="nav-menu">
+        <ul class="nav-links">
+          <li><a href="#home" class="active" style="font-size:large;font-weight: 900;">Home</a></li>
+          <li><a href="#about" style="font-size:large;font-weight: 900;">About</a></li>
+          <li><a href="#rooms" style="font-size:large;font-weight: 900;">Rooms</a></li>
+          <li><a href="#amenities" style="font-size:large;font-weight: 900;">Amenities</a></li>
+          <li><a href="#dining" style="font-size:large;font-weight: 900;">Dining</a></li>
+          <li><a href="#gallery" style="font-size:large;font-weight: 900;">Gallery</a></li>
+          <li><a href="#contact" style="font-size:large;font-weight: 900;">Contact</a></li>
+        </ul>
+        <a href="#reservation" class="btn btn-primary nav-btn" style="font-size:medium;">Book Now</a>
+      </div>
+
+      <div class="hamburger" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+   
+  <section id="home" class="hero">
+    
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <div class="hero-badge">
+       <i class="fas fa-award"></i> Five-Star Luxury Since 2023
+      </div>
+      <h1>Experience <em>Timeless</em> Elegance</h1>
+      <p>Discover unparalleled comfort at Grand Azure Residency — where High-class City meets breathtaking mountain views and refined luxury living.</p>
+      <div class="hero-buttons">
+        <a href="#reservation" class="btn btn-primary"><i class="fas fa-calendar-check"></i> Reserve Your Stay</a>
+        <a href="#rooms" class="btn btn-outline"><i class="fas fa-bed"></i> Explore Rooms</a>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <span>Scroll</span>
+      <i class="fas fa-chevron-down"></i>
+    </div>
+  </section>
+
+  <!-- Booking Widget -->
+  <div class="booking-widget">
+    <div class="container">
+      <form class="booking-card" id="bookingForm">
+        <div class="booking-field">
+          <label for="heroCheckIn">Check In</label>
+          <input type="date" id="heroCheckIn" required>
+        </div>
+        <div class="booking-field">
+          <label for="heroCheckOut">Check Out</label>
+          <input type="date" id="heroCheckOut" required>
+        </div>
+        <div class="booking-field">
+          <label for="heroGuests">Guests</label>
+          <select id="heroGuests">
+             <option value="" disabled selected>Select</option>
+            <option value="1">1 Guest</option>
+            <option value="2">2 Guests</option>
+            <option value="3">3 Guests</option>
+            <option value="4">4 Guests</option>
+            <option value="5+">5+ Guests</option>
+          </select>
+        </div>
+        <div class="booking-field">
+          <label for="heroRoom">Room Type</label>
+          <select id="heroRoom">
+             <option value="" disabled selected>Select</option>
+            <option value="Deluxe">Standard Room</option>
+            <option value="Executive">Family Suite</option>
+            <option value="Presidential">Super Deluxe</option>
+            
+          </select>
+        </div>
+        <div class="booking-field">
+          <label for="heroRooms">Rooms</label>
+          <select id="heroRooms">
+             <option value="" disabled selected>Select</option>
+            <option value="1">1 Room</option>
+            <option value="2">2 Rooms</option>
+            <option value="3">3 Rooms</option>
+          </select>
+        </div>
+        <div class="booking-submit">
+          <button type="submit" class="btn btn-primary"><i class="fas fa-search"></i> Check Availability</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Features Strip -->
+  <section class="features-strip">
+    <div class="container">
+      <div class="features-grid reveal">
+        <div class="feature-item">
+          <div class="feature-icon"><i class="fas fa-concierge-bell"></i></div>
+          <h3 style="font-weight: 900;">24/7 Room Service</h3>
+          <p>Personalized service around the clock for every need</p>
+        </div>
+        <div class="feature-item">
+          <div class="feature-icon"><i class="fas fa-wifi"></i></div>
+          <h3>Free High-Speed WiFi</h3>
+          <p>Complimentary fiber internet throughout the property</p>
+        </div>
+        <div class="feature-item">
+          <div class="feature-icon"><i class="fas fa-swimming-pool"></i></div>
+          <h3>Tea Provided</h3>
+          <p>Enjoy a warm cup of tea anytime in the comfort of your room. Choose from black, green, or herbal teas, and relax at your own pace.</p>
+        </div>
+        <div class="feature-item">
+          <div class="feature-icon"><i class="fas fa-spa"></i></div>
+          <h3>Luxury Facilities</h3>
+          <p>From the moment you arrive, you will experience the best of comfort and convenience. Enjoy fast Wi-Fi, secure parking – all included to elevate your stay. 
+            We have taken care of every detail, so you can simply relax and enjoy.
+</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-images reveal">
+          <div class="about-img-main">
+            <img src="E:\Ayman\front.png" alt="Grand Azure Hotel Lobby">
+          </div>
+          <div class="about-img-secondary">
+            <img src="E:\Ayman\front1.png" alt="Hotel Interior">
+          </div>
+          <div class="experience-badge">
+            <div class="num" data-count="3" data-suffix="+">0</div>
+            <div class="label">Years of Excellence</div>
+          </div>
+        </div>
+
+        <div class="about-text reveal">
+          <span class="section-tag">About Us</span>
+          <h2 class="section-title">A Legacy of Refined Mountain</h2>
+          <p class="section-subtitle">Ayman Residency is a premium accommodation destination located in the vibrant neighborhood of the beautiful mountain of Tiruvannamalai.
+             We are dedicated to providing business and leisure travelers with a seamless, comfortable, and productive stay experience.
+             Our residency combines contemporary design with thoughtful amenities to meet the needs of today’s discerning guests.
+              From high-speed Wi-Fi and fully equipped workspaces to 24/7 security and concierge support, every element of our property is curated to ensure your stay is smooth and stress-free.</p>
+
+          <ul class="about-list">
+            <li>
+              <i class="fas fa-check-circle"></i>
+              <div>
+                <strong>Excellence: </strong> We never compromise on quality or service.
+              </div>
+            </li>
+            <li>
+              <i class="fas fa-check-circle"></i>
+              <div>
+                <strong>Prime Location</strong> — Steps from Tiruvannamalai temple mountain, shopping districts, and cultural landmarks
+              </div>
+            </li>
+            <li>
+              <i class="fas fa-check-circle"></i>
+              <div>
+                <strong>Integrity: </strong> We are honest, transparent, and reliable.
+              </div>
+            </li>
+             <li>
+              <i class="fas fa-check-circle"></i>
+              <div>
+                <strong>Guest-Centric:</strong> Your comfort and satisfaction are our top priorities.
+              </div>
+            </li>
+             <li>
+              <i class="fas fa-check-circle"></i>
+              <div>
+                <strong>Innovation:</strong> We continuously improve to exceed expectations.
+              </div>
+            </li>
+          </ul>
+  <p>Whether you are here for a night, a week, or a month, [Residency Name] is your trusted partner in comfort and convenience.</p>
+         <br> <a href="#reservation" class="btn btn-dark">Plan Your Visit</a>
+
+          <div class="about-stats">
+            <div class="stat-item">
+              <h3 data-count="98" data-suffix="%">0</h3>
+              <p>Guest Satisfaction</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Rooms -->
+  <section id="rooms" class="rooms">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Accommodations</span>
+        <h2 class="section-title">Rooms &amp; Suites</h2>
+        <p class="section-subtitle">Each room is a sanctuary of comfort, designed with meticulous attention to detail and premium furnishings.</p>
+      </div>
+
+      <div class="room-filters reveal">
+        <button class="filter-btn active" data-filter="all">All Rooms</button>
+        <button class="filter-btn" data-filter="standard">Standard</button>
+        <button class="filter-btn" data-filter="suite">Suites</button>
+        <button class="filter-btn" data-filter="premium">Premium</button>
+      </div>
+
+      <div class="rooms-grid">
+        <article class="room-card reveal" data-category="standard">
+          <div class="room-image">
+            <img src="E:\Ayman\Standard2.jpeg" alt="Standard">
+            <span class="room-badge">Popular</span>
+            <div class="room-price">Rs.2900<span>/ night</span></div>
+          </div>
+          <div class="room-content">
+            <h3>Standard</h3>
+            <div class="room-meta">
+              <span><i class="fas fa-expand"></i> 280 sqrfeet</span>
+              <span><i class="fas fa-user"></i> 2 Guests</span>
+              <span><i class="fas fa-bed"></i> King Bed</span>
+            </div>
+            <p>Elegant room with city views, premium bedding, and marble bathroom.</p>
+            <div class="room-amenities">
+              <span>WiFi</span><span>Tea Provide</span><span>Smart TV</span><span>Work Desk</span><span>Room Service</span>
+            </div>
+            <div class="room-actions">
+              <button class="btn btn-outline btn-dark" data-room="deluxe" style="border-color:#f7f9fc;color:var(--navy); color: #e0e4ea;">Details</button>
+              <a href="#reservation" class="btn btn-primary">Book</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="room-card reveal" data-category="suite">
+          <div class="room-image">
+            <img src="E:\Ayman\family.jpeg" alt="Family Suite">
+            <span class="room-badge">Suite</span>
+            <div class="room-price">Rs.3900 <span>/ night</span></div>
+          </div>
+          <div class="room-content">
+            <h3>Family Suite</h3>
+            <div class="room-meta">
+              <span><i class="fas fa-expand"></i> 320 sqrfeet</span>
+              <span><i class="fas fa-user"></i> 2 Guests</span>
+              <span><i class="fas fa-bed"></i> King + Sofa</span>
+            </div>
+            <p>Spacious suite with living area, lounge access, and panoramic views.</p>
+            <div class="room-amenities">
+              <span>High-Speed Wifi</span><span>Tea Provide</span><span>Smart Tv</span><span>Work Desk</span><span>Room Service</span>
+            </div>
+            <div class="room-actions">
+              <button class="btn btn-outline btn-dark" data-room="executive" style="border-color:#e0e4ea;color:var(--navy);color: #e0e4ea;">Details</button>
+              <a href="#reservation" class="btn btn-primary">Book</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="room-card reveal" data-category="premium">
+          <div class="room-image">
+            <img src="E:\Ayman\deluxe.jpg" alt="Super Deluxe">
+            <span class="room-badge">Deluxe</span>
+            <div class="room-price">Rs.4900<span>/ night</span></div>
+          </div>
+          <div class="room-content">
+            <h3>Super Deluxe</h3>
+            <div class="room-meta">
+              <span><i class="fas fa-expand"></i> 320 Sqrfeet</span>
+              <span><i class="fas fa-user"></i> 4 Guests</span>
+              <span><i class="fas fa-bed"></i>  King Bed + 2 Premium Sofas </span>
+            </div>
+            <p>Luxury bedroom, private dining,  Free High-Speed Wifi and wonderfiul City and Mountain views.</p>
+            <div class="room-amenities">
+              <span>LED Tv</span><span>High-Speed Wifi</span><span>Work desk</span><span>Room Service</span>
+            </div>
+            <div class="room-actions">
+              <button class="btn btn-outline btn-dark" data-room="presidential" style="border-color:#e0e4ea;color:var(--navy);color: #e0e4ea;">Details</button>
+              <a href="#reservation" class="btn btn-primary">Book</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="room-card reveal" data-category="standard">
+          <div class="room-image">
+            <img src="https://images.unsplash.com/photo-1590490360182-c33d57733427?w=600&q=80" alt="Ocean View Room">
+            <div class="room-price">Rs.5500 <span>/ night</span></div>
+          </div>
+          <div class="room-content">
+            <h3>City View Room</h3>
+            <div class="room-meta">
+              <span><i class="fas fa-expand"></i> 320 sqft</span>
+              <span><i class="fas fa-user"></i> 2 Guests</span>
+              <span><i class="fas fa-bed"></i> Queen Bed</span>
+            </div>
+            <p>Breathtaking down from Mountain panoramas from your Window Side.</p>
+            <div class="room-amenities">
+              <span>Balcony</span><span>Mountain and City View</span><span>Safe</span><span>Room Service</span>
+            </div>
+            <div class="room-actions">
+              <button class="btn btn-outline btn-dark" data-room="ocean" style="border-color:#e0e4ea;color:var(--navy);color: #e0e4ea;">Details</button>
+              <a href="#reservation" class="btn btn-primary">Book</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="room-card reveal" data-category="suite">
+          <div class="room-image">
+            <img src="E:\Ayman\City.jpg" alt="Family Suite">
+            <div class="room-price">Rs.5900 <span>/ night</span></div>
+          </div>
+          <div class="room-content">
+            <h3>Family Suite</h3>
+            <div class="room-meta">
+              <span><i class="fas fa-expand"></i> 320 Sqft</span>
+              <span><i class="fas fa-user"></i> 4 Guests</span>
+              <span><i class="fas fa-bed"></i> King + 2 Twin</span>
+            </div>
+            <p>Connecting rooms with kids' amenities and family dining options.</p>
+            <div class="room-amenities">
+              <span>Kids Menu</span><span>Gaming</span><span>Crib</span><span>2 Baths</span><span>Room Service</span>
+            </div>
+            <div class="room-actions">
+              <button class="btn btn-outline btn-dark" data-room="family" style="border-color:#e0e4ea;color:var(--navy);color: #e0e4ea;">Details</button>
+              <a href="#reservation" class="btn btn-primary">Book</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="room-card reveal" data-category="premium">
+          <div class="room-image">
+            <img src="https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?w=600&q=80" alt="Skyline Penthouse">
+            <span class="room-badge">Exclusive</span>
+            <div class="room-price">Rs.6900 <span>/ night</span></div>
+          </div>
+          <div class="room-content">
+            <h3>Skyline Penthouse</h3>
+            <div class="room-meta">
+              <span><i class="fas fa-expand"></i> 430 sqft</span>
+              <span><i class="fas fa-user"></i> 6 Guests</span>
+              <span><i class="fas fa-bed"></i> 3 King Beds</span>
+            </div>
+            <p>Top-floor penthouse with private pool, wine cellar, and concierge.</p>
+            <div class="room-amenities">
+              <span>Private Pool</span><span>Cinema</span><span>Chef Kitchen</span><span>Elevator</span>
+            </div>
+            <div class="room-actions">
+              <button class="btn btn-outline btn-dark" data-room="penthouse" style="border-color:#e0e4ea;color:var(--navy);color: #e0e4ea;">Details</button>
+              <a href="#reservation" class="btn btn-primary">Book</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Amenities -->
+  <section id="amenities" class="amenities">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Facilities</span>
+        <h2 class="section-title">World-Class Amenities</h2>
+        <p class="section-subtitle">Everything you need for an unforgettable stay, from wellness to entertainment.</p>
+      </div>
+
+      <div class="amenities-grid reveal">
+        <div class="amenity-card">
+         <i class="fas fa-broom"></i>
+         </i> <h3>Daily House-Keeping</h3>
+          <p>State-of-the-art gym with personal trainers available 24/7</p>
+        </div>
+        
+        <div class="amenity-card">
+          <i class="fas fa-utensils"></i>
+          <h3>Fine Dining</h3>
+          <p>Michelin-starred restaurant and rooftop lounge bar</p>
+        </div>
+        <div class="amenity-card">
+          <i class="fas fa-briefcase"></i>
+          <h3>Business Center</h3>
+          <p>Meeting rooms, conference halls, and executive services</p>
+        </div>
+        <div class="amenity-card">
+          <i class="fas fa-car"></i>
+          <h3>Car Parking</h3>
+          <p>Complimentary valet and electric vehicle charging stations</p>
+        </div>
+        <div class="amenity-card">
+          <i class="fas fa-snowflake"></i>
+          <h3>Air Conditioner</h3>
+          <ul>
+          <p><li>🌡️ Temperature Range : 16°C–32°C (Adjustable)</li>
+             <li>🌀 Cooling Capacity  : 1.5 Ton (Covers up to 200 sq.ft)</li>
+             <li>🔇 Noise Level       : As quiet as a library (32 dB)</li>
+        </div>
+       
+       
+        <div class="amenity-card">
+          <i class="fas fa-taxi"></i>
+          <h3>Taxi</h3>
+          <p>Private Cab service to Tiruvannamalai temple from Ayman residency </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Dining -->
+  <section id="dining" class="dining">
+    <div class="container">
+      <div class="dining-grid">
+        <div class="dining-image reveal">
+          <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=800&q=80" alt="Azure Restaurant">
+          <div class="dining-hours">
+            <div><strong>Breakfast</strong> 6:30 AM – 10:30 AM</div>
+            <div><strong>Lunch</strong> 12:00 PM – 3:00 PM</div>
+            <div><strong>Dinner</strong> 6:00 PM – 11:00 PM</div>
+          </div>
+        </div>
+
+        <div class="dining-text reveal">
+          <span class="section-tag">Culinary Excellence</span>
+          <h2 class="section-title">Azure Restaurant &amp; Lounge</h2>
+          <p class="section-subtitle">Savor exquisite cuisine crafted by our Michelin-starred chefs using locally sourced, seasonal ingredients.</p>
+
+          <div class="dining-features">
+            <div class="dining-feature">
+              <i class="fas fa-wine-glass-alt"></i>
+              <div>
+                <h4>Wine Cellar</h4>
+                <p>Over 500 curated wines from around the world</p>
+              </div>
+            </div>
+            <div class="dining-feature">
+              <i class="fas fa-leaf"></i>
+              <div>
+                <h4>Farm to Table</h4>
+                <p>Organic ingredients from local partner farms</p>
+              </div>
+            </div>
+            <div class="dining-feature">
+              <i class="fas fa-moon"></i>
+              <div>
+                <h4>Rooftop Bar</h4>
+                <p>Craft cocktails with stunning sunset views</p>
+              </div>
+            </div>
+            <div class="dining-feature">
+              <i class="fas fa-birthday-cake"></i>
+              <div>
+                <h4>Private Dining</h4>
+                <p>Intimate rooms for special celebrations</p>
+              </div>
+            </div>
+          </div>
+
+          <a href="#reservation" class="btn btn-primary"><i class="fas fa-utensils"></i> Reserve a Table</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery -->
+  <section id="gallery" class="gallery">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Visual Tour</span>
+        <h2 class="section-title">Photo Gallery</h2>
+        <p class="section-subtitle">Take a glimpse into the luxury that awaits you at Ayman Residency.</p>
+      </div>
+
+      <div class="gallery-grid reveal">
+        <div class="gallery-item">
+          <img src="E:\Ayman\photo.jpg" alt="Hotel Exterior">
+          <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+        </div>
+        <div class="gallery-item">
+          <img src="E:\Ayman\photo2.jpg" alt="Pool">
+          <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+        </div>
+        <div class="gallery-item">
+          <img src="E:\Ayman\photo3.jpg" alt="Spa">
+          <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+        </div>
+        <div class="gallery-item">
+          <img src="E:\Ayman\photo4.jpg" alt="Conference">
+          <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+        </div>
+        <div class="gallery-item">
+          <img src="E:\Ayman\photo5.jpg" alt="Bar">
+          <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Special Offers -->
+   <section id="gallery" class="gallery">
+    <div class="container">
+      <div class="section-header reveal">
+      
+        <span class="section-tag">Visual Tour</span>
+        <h1 class="section-title">Madeena Hall</h1>
+        <p class="section-subtitle">Take a glimpse into the luxury that awaits you at Ayman Residency.</p>
+      </div>
+
+      <div class="gallery-grid reveal" >
+        <div class="gallery-item" >
+          <img src="E:\Ayman\madeena.jpg" alt="Hotel Exterior">
+          <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+        </div>
+        <div class="gallery-item">
+          <img src="E:\Ayman\madeena1.jpg" alt="Pool">
+          <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+        </div>
+        <div class="gallery-item">
+          <img src="E:\Ayman\madeena2.jpg" alt="Spa">
+          <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+        </div>
+        <div class="gallery-item">
+          <img src="E:\Ayman\prayer.jpg" alt="Conference"><text>Prayer Hall</text>
+          <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+        </div>
+        <div class="gallery-item">
+          <img src="E:\Ayman\prayer1.jpg" alt="Bar">
+          <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <!-- Testimonials -->
+  <section class="testimonials">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Guest Reviews</span>
+        <h2 class="section-title">What Our Guests Say</h2>
+      </div>
+
+      <div class="testimonial-slider reveal">
+        <div class="slider-arrows">
+          <button class="slider-arrow prev" aria-label="Previous"><i class="fas fa-chevron-left"></i></button>
+          <button class="slider-arrow next" aria-label="Next"><i class="fas fa-chevron-right"></i></button>
+        </div>
+
+        <div class="testimonial-track">
+          <div class="testimonial-slides">
+            <div class="testimonial-slide">
+              <div class="testimonial-card">
+                <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+                <p>"An absolutely magical experience. The staff anticipated our every need, the suite was breathtaking, and the restaurant exceeded all expectations. We'll be back!"</p>
+                <div class="testimonial-author">
+                  <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&q=80" alt="Sarah Mitchell">
+                  <div>
+                    <h4>Sarah Mitchell</h4>
+                    <span>New York, USA</span>
+                    <div class="testimonial-rating">
+                      <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="testimonial-slide">
+              <div class="testimonial-card">
+                <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+                <p>"Perfect for our honeymoon. The ocean view room, rooftop pool, and spa made it unforgettable. Grand Azure sets the gold standard for luxury hospitality."</p>
+                <div class="testimonial-author">
+                  <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&q=80" alt="James Chen">
+                  <div>
+                    <h4>James &amp; Emily Chen</h4>
+                    <span>Singapore</span>
+                    <div class="testimonial-rating">
+                      <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="testimonial-slide">
+              <div class="testimonial-card">
+                <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+                <p>"Hosted our corporate retreat here — flawless event coordination, premium meeting facilities, and the team went above and beyond. Highly recommended for business events."</p>
+                <div class="testimonial-author">
+                  <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&q=80" alt="David Okonkwo">
+                  <div>
+                    <h4>David Okonkwo</h4>
+                    <span>London, UK</span>
+                    <div class="testimonial-rating">
+                      <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="slider-nav">
+          <button class="slider-dot active" aria-label="Slide 1"></button>
+          <button class="slider-dot" aria-label="Slide 2"></button>
+          <button class="slider-dot" aria-label="Slide 3"></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq">
+    <div class="container">
+      <div class="faq-grid">
+        <div class="reveal">
+          <span class="section-tag">FAQ</span>
+          <h2 class="section-title">Frequently Asked Questions</h2>
+          <p class="section-subtitle">Find answers to common questions about your stay at Grand Azure Residency.</p>
+        </div>
+
+        <div class="faq-list reveal">
+          <div class="faq-item">
+            <button class="faq-question">What are the check-in and check-out times? <i class="fas fa-chevron-down"></i></button>
+            <div class="faq-answer"><p>Check-in is from 3:00 PM and check-out is by 11:00 AM. Early check-in and late check-out may be available upon request, subject to availability.</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question">Is parking available at the hotel? <i class="fas fa-chevron-down"></i></button>
+            <div class="faq-answer"><p>Yes, we offer complimentary valet parking for all guests. Self-parking is also available in our underground garage. Electric vehicle charging stations are provided free of charge.</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question">Do you allow pets? <i class="fas fa-chevron-down"></i></button>
+            <div class="faq-answer"><p>We welcome pets up to 25 lbs in designated pet-friendly rooms. A pet fee of $75 per night applies. Please inform us at the time of booking.</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question">What is your cancellation policy? <i class="fas fa-chevron-down"></i></button>
+            <div class="faq-answer"><p>Reservations may be cancelled free of charge up to 48 hours before arrival. Cancellations within 48 hours are subject to one night's room charge.</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question">Do you offer airport shuttle service? <i class="fas fa-chevron-down"></i></button>
+            <div class="faq-answer"><p>Complimentary airport transfers are included for suite and penthouse guests. Standard room guests can arrange private limousine service at an additional charge.</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reservation -->
+  <section id="reservation" class="reservation">
+    <div class="container">
+      <div class="reservation-wrapper">
+        <div class="reservation-info reveal">
+          <span class="section-tag">Book Your Stay</span>
+          <h2 class="section-title">Make a Reservation</h2>
+          <p class="section-subtitle">Complete the form and our reservations team will confirm your booking within 24 hours.</p>
+
+          <div class="contact-items">
+            <div class="contact-item">
+              <i class="fas fa-phone-alt"></i>
+              <div>
+                <h4>Reservations Hotline</h4>
+                <p>+91 9514810530 — Available 12/7</p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <i class="fas fa-envelope"></i>
+              <div>
+                <h4>Email</h4>
+                <p>aymanresidency21.com</p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <i class="fas fa-clock"></i>
+              <div>
+                <h4>Best Rate Guarantee</h4>
+                <p>Book direct for the lowest available rates</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <form class="reservation-form reveal" id="reservationForm">
+          <h3>Reservation Details</h3>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="resName">Full Name</label>
+              <input type="text" id="resName" placeholder="Joshua Shan" required>
+            </div>
+            <div class="form-group">
+              <label for="resEmail">Email Address</label>
+              <input type="email" id="resEmail" placeholder="joshua@gmail.com" required>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="resPhone">Phone Number</label>
+              <input type="tel" id="resPhone" placeholder="+91 1234567890" required>
+            </div>
+            <div class="form-group">
+              <label for="resRoom">Room Type</label>
+              <select id="resRoom" required>
+                <option value="">Select Room</option>
+                <option>Standard Room — Rs.2900/night</option>
+                <option>Family Suite — Rs.3900/night</option>
+                <option>Deluxe Room — Rs.4900/night</option>
+                <option>Ocean View Room — $249/night</option>
+                <option>Family Suite — $399/night</option>
+                <option>Skyline Penthouse — $899/night</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="resCheckIn">Check-In Date</label>
+              <input type="date" id="resCheckIn" required>
+            </div>
+            <div class="form-group">
+              <label for="resCheckOut">Check-Out Date</label>
+              <input type="date" id="resCheckOut" required>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="resGuests">Number of Guests</label>
+            <select id="resGuests">
+              <option value="1">1 Guest</option>
+              <option value="2" selected>2 Guests</option>
+              <option value="3">3 Guests</option>
+              <option value="4">4 Guests</option>
+              <option value="5+">5+ Guests</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="resNotes">Special Requests</label>
+            <textarea id="resNotes" placeholder="Early check-in, dietary requirements, celebration arrangements..."></textarea>
+          </div>
+         <center><button type="submit" class="btn btn-primary form-submit"><i class="fas fa-paper-plane"></i> Submit Reservation</button></center> 
+        </form>
+      </div>
+    </div>
+  </section>
+ <center><br><a href="Bill.html" 
+   style="text-decoration: none; 
+          background: #1e3c72; 
+          color: white; 
+          padding: 14px 32px; 
+          border-radius: 30px; 
+          font-weight:900; 
+          font-size: x-large;
+          display: inline-block;
+          transition: all 0.3s;
+          box-shadow: 0 50px 50px rgba(30,60,114,0.3);"
+   onmouseover="this.style.background='#14305a'; this.style.transform='scale(1.05)';"
+   onmouseout="this.style.background='#1e3c72'; this.style.transform='scale(1)';">
+    Ayman Residency Payment Bill
+</a></center>
+  <!-- Contact -->
+  <section id="contact" class="contact">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Location</span>
+        <h2 class="section-title">Find Us</h2>
+        <p class="section-subtitle">Conveniently located in the heart of Tiruvannamalai with easy access to attractions.</p>
+      </div>
+
+      <div class="contact-grid reveal">
+        <div class="contact-cards">
+          <div class="contact-card">
+            <i class="fas fa-map-marker-alt"></i>
+            <h3>Address</h3>
+            <p>Kilanakkarai<br>Tiruvannamalai District<br>Tamilnadu, 606603</p>
+          </div>
+          <div class="contact-card">
+            <i class="fas fa-phone"></i>
+            <h3>Phone</h3>
+            <p>Reservations: +91 9514810530<br>Front Desk:  +91 9514810530<br>Fax:  +91 9514810530</p>
+          </div>
+          <div class="contact-card">
+            <i class="fas fa-clock"></i>
+            <h3>Front Desk Hours</h3>
+            <p>Open 12 hours, 7 days a week<br>Concierge: 6:00 AM – 12:00 AM<br>Room Service: 12/7</p>
+          </div>
+        </div>
+        <div class="contact-map">
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3706.6256889321994!2d79.0642194!3d12.209409100000002!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bacbf000a1344b7%3A0x7e294fa2d8f5890e!2sAYMAN%20RESIDENCY!5e1!3m2!1sen!2sin!4v1783386832006!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Newsletter -->
+  <section class="newsletter">
+    <div class="container">
+      <div class="newsletter-content reveal">
+        <h3>Join Our Exclusive Club</h3>
+        <p>Subscribe for special offers, event invitations, and travel inspiration.</p>
+        <form class="newsletter-form" id="newsletterForm">
+          <input type="email" placeholder="Your email address" required>
+          <button type="submit" class="btn btn-dark">Subscribe</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-about">
+          <div class="logo-text">
+            <h3>Ayman Residency</h3>
+          </div>
+          <p>Experience the pinnacle of luxury mountain. Where every detail is crafted for your comfort and every moment becomes a cherished memory.</p>
+          <div class="footer-social">
+            <a href="https://www.facebook.com/" aria-label="Facebook" style="color: #0657ed;font-size: x-large;font-weight: 200;"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://www.instagram.com/" aria-label="Instagram" style="color: rgb(227, 8, 103);font-size: x-large;font-weight: 200;"><i class="fab fa-instagram"></i></a>
+            <a href="http:/wa.me/919514810530" aria-label="Whatsapp" style="color: rgb(19, 207, 50);font-size: x-large;font-weight: 200;"><i class="fab fa-whatsapp"></i></a>
+            <a href="https://www.youtube.com/@AymanResidency" aria-label="YouTube" style="color: #FF0000;font-size: x-large;font-weight: 200;"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#rooms">Rooms &amp; Suites</a></li>
+            <li><a href="#amenities">Amenities</a></li>
+            <li><a href="#reservation">Book Now</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="#dining">Restaurant</a></li>
+            <li><a href="#amenities">Spa &amp; Wellness</a></li>
+            <li><a href="#">Events &amp; Weddings</a></li>
+            <li><a href="#"> Taxi</a></li>
+            <li><a href="Project 1.html">Admin Panel</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links">
+          <h4>Policies</h4>
+          <ul>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+            <li><a href="#">Cancellation Policy</a></li>
+            <li><a href="#">Cookie Policy</a></li>
+            <li><a href="#">Accessibility</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Ayman Residency. All rights reserved.</p>
+        <p>Designed with <i class="fas fa-heart" style="color:var(--gold);"></i> for exceptional hospitality</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Room Detail Modal -->
+  <div class="modal-overlay" id="roomModal">
+    <div class="modal-box">
+      <button class="modal-close" aria-label="Close"><i class="fas fa-times"></i></button>
+      <div class="modal-image">
+        <img id="modalImg" src="" alt="Room">
+      </div>
+      <div class="modal-content">
+        <h2 id="modalTitle"></h2>
+        <p id="modalDesc"></p>
+        <div class="room-meta" style="margin:20px 0;">
+          <span><i class="fas fa-expand"></i> <span id="modalSize"></span></span>
+          <span><i class="fas fa-user"></i> <span id="modalGuests"></span></span>
+          <span><i class="fas fa-bed"></i> <span id="modalBed"></span></span>
+          <span><i class="fas fa-tag"></i> <strong id="modalPrice"></strong></span>
+        </div>
+        <div class="room-amenities" id="modalAmenities"></div>
+        <a href="#reservation" class="btn btn-primary" style="margin-top:20px;" onclick="document.getElementById('roomModal').classList.remove('active')">Book This Room</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Gallery Lightbox -->
+  <div class="lightbox" id="lightbox">
+    <button class="lightbox-close" aria-label="Close"><i class="fas fa-times"></i></button>
+    <img id="lightboxImg" src="" alt="Gallery image">
+  </div>
+
+  <!-- Back to Top -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <script src="hotel-script.js"></script>
+</body>
+</html>
